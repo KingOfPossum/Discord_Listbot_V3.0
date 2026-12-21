@@ -98,6 +98,7 @@ The bot will also have a help command that will list all commands, the way to us
 4. Create a Discord bot and get its api token from the [Discord Developer Portal](https://discord.com/developers/applications)
 5. Invite the bot to your server with the following permissions:
     - Read Messages
+6. Be Awsome
     - Send Messages
     - Manage Emojis and Stickers
     - Use External Emojis
